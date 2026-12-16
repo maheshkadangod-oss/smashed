@@ -41,12 +41,13 @@ Stock changes through the night. Delivery prices on Zomato can differ. Bestselle
 - Pepsi (₹150)
 - Coca Cola (₹150)
 - Mirinda Citrus (₹195)
-- Pepsi Max (₹195)
 - Monster mango loco (₹195)
-- Fanta dark cherry (₹195)
+- Coca cola light (₹195)
 - Sprite (₹150)
-- Coke zero (₹150)
-- Fanta exotic (₹195)
+- Pepsi Zero Sugar (₹150)
+- Redbull apple muscot (₹175)
+- Redbull pomeli (₹175)
+- 7 up zero sugar (₹150)
 
 ### Soft drinks and water
 - Mineral Water (₹20)
