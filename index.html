@@ -613,7 +613,7 @@ h1,h2,h3{font-weight:400}
 .stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
 #bgseq{position:absolute;inset:-6%;width:112%;height:112%;filter:blur(28px) saturate(1.2) brightness(.42);transform:scale(1.05)}
 .stage::before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(ellipse at center, transparent 30%, rgba(11,20,24,.85) 100%)}
-.panel{position:absolute;z-index:2;left:50%;top:50%;transform:translate(-50%,-46%);height:min(78vh,860px);aspect-ratio:600/784;
+.panel{position:absolute;z-index:2;left:50%;top:50%;transform:translate(-50%,-46%);height:min(78vh,860px);height:min(78svh,860px);aspect-ratio:600/784;
   border-radius:18px;overflow:hidden;box-shadow:0 40px 120px rgba(0,0,0,.6), 0 0 0 1px var(--line)}
 #seq{width:100%;height:100%}
 .hud{position:absolute;inset:0;z-index:3;pointer-events:none}
@@ -700,7 +700,7 @@ section{position:relative}
 .more .btn{margin-top:14px}
 
 /* build */
-.build{display:grid;grid-template-columns:1fr 1fr;min-height:100vh;align-items:stretch;background:var(--wine)}
+.build{display:grid;grid-template-columns:1fr 1fr;min-height:100vh;min-height:100svh;align-items:stretch;background:var(--wine)}
 .build .vid{position:relative;overflow:hidden}
 .build video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .build .txt{display:flex;flex-direction:column;justify-content:center;padding:clamp(48px,8vw,120px) var(--gut)}
@@ -714,7 +714,7 @@ section{position:relative}
 
 /* night */
 .night .cols{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,64px);align-items:center}
-.night .stack{position:relative;height:min(78vh,760px)}
+.night .stack{position:relative;height:min(78vh,760px);height:min(78svh,760px)}
 .night .stack figure{position:absolute;border-radius:20px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5)}
 .night .stack .a{left:0;top:0;width:62%;height:86%}
 .night .stack .b{right:0;bottom:0;width:48%;height:62%;border:6px solid var(--ink)}
@@ -826,7 +826,7 @@ footer .base{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 /* ---------- anatomy: the burger comes apart as you scroll ---------- */
 #anatomy{position:relative;height:340vh;background:#010101}
 .astage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;display:grid;place-items:center}
-.awrap{position:relative;width:min(78vh,92vw);aspect-ratio:1;margin-top:3vh}
+.awrap{position:relative;width:min(78vh,92vw);width:min(78svh,92vw);aspect-ratio:1;margin-top:3vh}
 #xseq{width:100%;height:100%}
 /* the source clip crops the top bun at peak; fade the top edge into the black */
 .awrap::before{content:"";position:absolute;left:0;right:0;top:0;height:18%;z-index:1;background:linear-gradient(#010101,transparent)}
@@ -888,7 +888,7 @@ footer .base{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 .fchap{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);max-width:36ch;min-height:84px}
 .fchap .mono{color:var(--cheese)}
 .fchap p{font-size:clamp(18px,1.6vw,22px);margin-top:8px;transition:opacity .3s}
-.fpanel{height:min(76vh,780px);aspect-ratio:540/795;border-radius:20px;overflow:hidden;box-shadow:0 40px 120px rgba(0,0,0,.6),0 0 0 1px var(--line)}
+.fpanel{height:min(76vh,780px);height:min(76svh,780px);aspect-ratio:540/795;border-radius:20px;overflow:hidden;box-shadow:0 40px 120px rgba(0,0,0,.6),0 0 0 1px var(--line)}
 #fseq{width:100%;height:100%;display:block}
 .fbar{position:absolute;left:var(--gut);right:var(--gut);bottom:24px;height:2px;background:var(--line);z-index:5}
 .fbar i{display:block;height:100%;background:linear-gradient(90deg,var(--ember),var(--cheese));transform-origin:left;transform:scaleX(0)}
@@ -930,7 +930,7 @@ html.has-cursor .cursor-dot{display:block;position:fixed;left:0;top:0;z-index:96
   .card.feature{flex-direction:column;min-height:auto}
   .card.feature .media{height:420px;flex:none}
   .build{grid-template-columns:1fr}
-  .build .vid{height:80vh}
+  .build .vid{height:80vh;height:80svh}
   .night .cols,.find .cols{grid-template-columns:1fr}
   .counter ol{display:none}
 }
