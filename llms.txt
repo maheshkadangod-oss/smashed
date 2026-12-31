@@ -40,13 +40,14 @@ Stock changes through the night. Delivery prices on Zomato can differ. Bestselle
 ### Imported sodas
 - Pepsi (₹150)
 - Coca Cola (₹150)
+- Mirinda (₹150)
 - Mirinda Citrus (₹195)
 - Pepsi Strawberry and Cream (₹195)
 - Coca cola light (₹195)
 - Pepsi Zero Sugar (₹150)
-- Redbull pomeli (₹175)
 - 7 up zero sugar (₹150)
 - Coke vannila (₹195)
+- Tango zero'd (₹195)
 
 ### Soft drinks and water
 - Mineral Water (₹20)
