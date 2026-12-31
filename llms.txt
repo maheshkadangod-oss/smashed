@@ -25,12 +25,12 @@ Stock changes through the night. Delivery prices on Zomato can differ. Bestselle
 
 ### Classic burgers
 - OG Smash (₹299) [Single ₹199 / Double ₹299 / Triple ₹399]: Smashed beef, caramelised, with melted cheddar, house sauce and pickles in a toasted brioche bun.
-- The Alchemy ★ (₹369) [Single ₹269 / Double ₹369 / Triple ₹469]: Smashed patties in signature sauce, melted cheese and caramelised onions. Sweet and tangy.
 - Tokyo (₹419) [Single ₹319 / Double ₹419 / Triple ₹519]: Smashed patties, melted cheese and mushrooms sautéed in house Tokyo sauce.
-- Jammin’ Bacon ★ (₹429) [Single ₹329 / Double ₹429 / Triple ₹529]: Smashed patties under smoky beef bacon jam, with cheese, pickles, lettuce and house sauces.
 - Animal Smash (₹349) [Double ₹349 / Triple ₹449]: Two smashed patties, signature animal sauce, double melted cheese and crisp lettuce. A take on the California double animal style.
 - Ranch Reserve ★ (₹529) [Double ₹529 / Triple ₹629]: Smashed patties with beef bacon bits, crunchy onion rings and signature ranch sauce.
 - Double Smoke (₹449) [Double ₹449 / Triple ₹549]
+- The Alchemy ★ (₹369) [Single ₹269 / Double ₹369 / Triple ₹469]: Smashed patties in signature sauce, melted cheese and caramelised onions. Sweet and tangy.
+- Jammin’ Bacon ★ (₹429) [Single ₹329 / Double ₹429 / Triple ₹529]: Smashed patties under smoky beef bacon jam, with cheese, pickles, lettuce and house sauces.
 - Double Bacon Cheese Burger (₹499) [Double ₹499 / Triple ₹599]
 
 ### Sandos
